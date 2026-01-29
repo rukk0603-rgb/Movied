@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MovieD</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <h1 id="movied">MovieD</h1>
+    <form id="form">
+      <input id="input" type="search">
+      <button id="searchbtn">検索</button>
+    </form>
+  </header>
+
+  <p id="viewLabel" class="view-label"></p>
+
+
+
+  <ul id="results"></ul>
+
+  <div id="overlay">
+    <div id="mordal">
+      <div id="detail">
+        <img id="detailIMG">
+
+        <div class="detail-info">
+        <h3 id="detailTitle"></h3>
+        <p>
+          <span class="label">Release Year : </span>
+          <span  id="detailYear"></span>
+        </p>
+        <p>
+          <span class="label">cast : </span>
+          <span id="detailActors"></span>
+        </p>
+        <p>
+          <span class="label">Writer : </span>
+          <span id="detailWriter"></span>
+        </p>
+        <p>
+          <span class="label">Runtime : </span>
+          <span id="detailRuntime"></span>
+        </p>
+        <button id="closeBtn">&times;</button>
+        <button id="favBtn"></button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+
+</html>
